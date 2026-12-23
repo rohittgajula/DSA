@@ -14,6 +14,16 @@ def solution(nums, val):
             slow += 1
     return slow
 
+def bruteforce(nums, val):
+    res = []
+    # ans = 0
+    for i in range(len(nums)):
+        if nums[i] != val:
+            res.append(nums[i])
+            print(f"nums[{i}]: {len(res)}")
+            print(len(res))
+    return len(res)
 
-print(solution(nums, val))
+# print(solution(nums, val))
+print(bruteforce(nums, val))
 
